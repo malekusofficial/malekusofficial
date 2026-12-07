@@ -85,11 +85,11 @@ I'm a Digital Content Creator and Technology Enthusiast passionate about explori
 
 ## 📈 Contribution Activity
 
-<div align="center">
+<p align="center">
+<img src="https://ghchart.rshah.org/0e75b6/malekusofficial" alt="Malek US GitHub Contribution Graph" width="95%" />
+</p>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=malekusofficial&theme=tokyo-night&hide_border=true" />
 
-</div>
 
 ---
 
@@ -104,15 +104,15 @@ I'm a Digital Content Creator and Technology Enthusiast passionate about explori
 
 ---
 
+
 ## 🌐 Connect With Me
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/malekusofficial">
+    <img src="https://img.shields.io/badge/GitHub-Malek_US-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
-<a href="https://github.com/malekusofficial">
-<img src="https://img.shields.io/badge/GitHub-Malek_US-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
 
 ---
 
