@@ -105,11 +105,14 @@ I'm a Digital Content Creator and Technology Enthusiast passionate about explori
 ---
 
 
-## 🌐 Connect With Me
+## 📺 My YouTube Channels
 
 <p align="center">
-  <a href="https://github.com/malekusofficial">
-    <img src="https://img.shields.io/badge/GitHub-Malek_US-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <a href="https://youtube.com/@artitechus" target="_blank">
+    <img src="https://img.shields.io/badge/ArtiTech_US-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="ArtiTech US"/>
+  </a>
+  <a href="https://youtube.com/@untoldgentv" target="_blank">
+    <img src="https://img.shields.io/badge/Untold_GenTV-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Untold GenTV"/>
   </a>
 </p>
 
